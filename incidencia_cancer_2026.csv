@@ -1,0 +1,1081 @@
+ano,uf,regiao,sexo,tipo,taxa_ajustada,url_fonte
+2026,AC,Norte,Homens,Bexiga,2.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Cavidade oral,6.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Cólon e reto,8.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Estômago,9.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Esôfago,4.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Fígado,8.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Glândula tireoide,3.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Laringe,3.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Leucemias,6.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Linfoma de Hodgkin,0.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Linfoma não Hodgkin,2.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Pele melanoma,1.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Próstata,24.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Pâncreas,2.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,Sistema nervoso central,3.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Homens,"Traqueia, brônquios e pulmão",9.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Bexiga,2.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Cavidade oral,1.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Colo do útero,19.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Corpo do útero,2.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Cólon e reto,6.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Estômago,3.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Esôfago,0.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Fígado,2.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Glândula tireoide,7.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Laringe,0.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Leucemias,3.65,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Linfoma de Hodgkin,1.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Linfoma não Hodgkin,1.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Mama feminina,23.98,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Ovário,3.25,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Pele melanoma,0.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Pâncreas,1.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,Sistema nervoso central,3.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AC,Norte,Mulheres,"Traqueia, brônquios e pulmão",12.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/acre
+2026,AL,Nordeste,Homens,Bexiga,4.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Cavidade oral,8.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Cólon e reto,11.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Estômago,7.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Esôfago,4.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Fígado,4.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Glândula tireoide,2.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Laringe,4.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Leucemias,5.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Linfoma de Hodgkin,1.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Linfoma não Hodgkin,4.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Pele melanoma,2.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Próstata,49.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Pâncreas,3.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,Sistema nervoso central,4.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Homens,"Traqueia, brônquios e pulmão",8.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Bexiga,1.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Cavidade oral,3.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Colo do útero,17.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Corpo do útero,6.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Cólon e reto,7.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Estômago,4.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Esôfago,1.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Fígado,3.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Glândula tireoide,8.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Laringe,0.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Leucemias,3.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Linfoma de Hodgkin,0.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Linfoma não Hodgkin,2.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Mama feminina,42.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Ovário,6.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Pele melanoma,1.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Pâncreas,3.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,Sistema nervoso central,4.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AL,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",7.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/alagoas
+2026,AM,Norte,Homens,Bexiga,2.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Cavidade oral,4.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Cólon e reto,10.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Estômago,15.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Esôfago,3.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Fígado,4.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Glândula tireoide,1.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Laringe,3.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Leucemias,5.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Linfoma de Hodgkin,0.65,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Linfoma não Hodgkin,2.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Pele melanoma,1.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Próstata,28.99,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Pâncreas,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,Sistema nervoso central,4.25,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Homens,"Traqueia, brônquios e pulmão",10.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Bexiga,0.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Cavidade oral,2.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Colo do útero,26.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Corpo do útero,5.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Cólon e reto,9.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Estômago,7.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Esôfago,0.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Fígado,3.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Glândula tireoide,6.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Laringe,0.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Leucemias,3.27,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Linfoma de Hodgkin,0.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Linfoma não Hodgkin,1.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Mama feminina,30.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Ovário,5.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Pele melanoma,0.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Pâncreas,2.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,Sistema nervoso central,3.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AM,Norte,Mulheres,"Traqueia, brônquios e pulmão",6.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amazonas
+2026,AP,Norte,Homens,Bexiga,1.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Cavidade oral,5.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Cólon e reto,7.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Estômago,18.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Esôfago,6.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Fígado,4.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Glândula tireoide,0.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Laringe,3.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Leucemias,4.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Linfoma de Hodgkin,0.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Linfoma não Hodgkin,4.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Pele melanoma,0.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Próstata,41.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Pâncreas,2.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,Sistema nervoso central,3.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Homens,"Traqueia, brônquios e pulmão",14.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Bexiga,0.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Cavidade oral,1.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Colo do útero,31.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Corpo do útero,3.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Cólon e reto,8.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Estômago,10.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Esôfago,0.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Fígado,4.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Glândula tireoide,3.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Laringe,0.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Leucemias,3.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Linfoma de Hodgkin,0.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Linfoma não Hodgkin,3.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Mama feminina,30.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Ovário,3.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Pele melanoma,0.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Pâncreas,1.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,Sistema nervoso central,2.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,AP,Norte,Mulheres,"Traqueia, brônquios e pulmão",6.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/amapa
+2026,BA,Nordeste,Homens,Bexiga,4.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Cavidade oral,10.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Cólon e reto,11.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Estômago,9.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Esôfago,6.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Fígado,5.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Glândula tireoide,2.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Laringe,5.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Leucemias,4.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Linfoma de Hodgkin,0.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Linfoma não Hodgkin,3.75,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Pele melanoma,1.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Próstata,63.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Pâncreas,3.98,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,Sistema nervoso central,4.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Homens,"Traqueia, brônquios e pulmão",10.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Bexiga,1.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Cavidade oral,2.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Colo do útero,13.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Corpo do útero,5.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Cólon e reto,10.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Estômago,4.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Esôfago,1.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Fígado,2.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Glândula tireoide,7.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Laringe,0.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Leucemias,3.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Linfoma de Hodgkin,0.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Linfoma não Hodgkin,2.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Mama feminina,42.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Ovário,5.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Pele melanoma,1.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Pâncreas,3.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,Sistema nervoso central,3.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,BA,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",6.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia
+2026,CE,Nordeste,Homens,Bexiga,4.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Cavidade oral,9.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Cólon e reto,11.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Estômago,13.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Esôfago,5.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Fígado,3.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Glândula tireoide,3.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Laringe,6.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Leucemias,8.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Linfoma de Hodgkin,0.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Linfoma não Hodgkin,5.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Pele melanoma,2.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Próstata,46.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Pâncreas,3.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,Sistema nervoso central,4.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Homens,"Traqueia, brônquios e pulmão",11.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Bexiga,1.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Cavidade oral,3.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Colo do útero,15.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Corpo do útero,5.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Cólon e reto,11.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Estômago,6.75,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Esôfago,1.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Fígado,2.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Glândula tireoide,14.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Laringe,1.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Leucemias,6.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Linfoma de Hodgkin,0.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Linfoma não Hodgkin,3.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Mama feminina,50.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Ovário,5.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Pele melanoma,1.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Pâncreas,3.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,Sistema nervoso central,3.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,CE,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",11.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/ceara
+2026,DF,Centro-Oeste,Homens,Bexiga,6.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Cavidade oral,9.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Cólon e reto,22.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Estômago,11.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Esôfago,7.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Fígado,6.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Glândula tireoide,4.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Laringe,4.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Leucemias,6.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Linfoma de Hodgkin,2.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Linfoma não Hodgkin,8.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Pele melanoma,5.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Próstata,57.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Pâncreas,6.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,Sistema nervoso central,6.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Homens,"Traqueia, brônquios e pulmão",14.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Bexiga,2.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Cavidade oral,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Colo do útero,14.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Corpo do útero,8.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Cólon e reto,27.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Estômago,6.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Esôfago,1.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Fígado,6.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Glândula tireoide,13.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Laringe,0.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Leucemias,3.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Linfoma de Hodgkin,1.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Linfoma não Hodgkin,5.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Mama feminina,66.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Ovário,8.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Pele melanoma,1.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Pâncreas,5.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,Sistema nervoso central,5.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,DF,Centro-Oeste,Mulheres,"Traqueia, brônquios e pulmão",11.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/distrito-federal
+2026,ES,Sudeste,Homens,Bexiga,7.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Cavidade oral,13.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Cólon e reto,18.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Estômago,10.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Esôfago,9.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Fígado,4.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Glândula tireoide,1.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Laringe,6.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Leucemias,4.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Linfoma de Hodgkin,0.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Linfoma não Hodgkin,5.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Pele melanoma,3.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Próstata,66.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Pâncreas,4.25,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,Sistema nervoso central,5.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Homens,"Traqueia, brônquios e pulmão",11.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Bexiga,2.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Cavidade oral,4.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Colo do útero,12.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Corpo do útero,5.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Cólon e reto,14.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Estômago,5.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Esôfago,1.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Fígado,2.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Glândula tireoide,3.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Laringe,0.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Leucemias,3.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Linfoma de Hodgkin,0.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Linfoma não Hodgkin,3.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Mama feminina,31.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Ovário,4.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Pele melanoma,3.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Pâncreas,3.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,Sistema nervoso central,3.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,ES,Sudeste,Mulheres,"Traqueia, brônquios e pulmão",7.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/espirito-santo
+2026,GO,Centro-Oeste,Homens,Bexiga,4.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Cavidade oral,8.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Cólon e reto,22.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Estômago,8.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Esôfago,5.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Fígado,3.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Glândula tireoide,3.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Laringe,4.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Leucemias,3.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Linfoma de Hodgkin,1.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Linfoma não Hodgkin,4.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Pele melanoma,1.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Próstata,59.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Pâncreas,3.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,Sistema nervoso central,5.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Homens,"Traqueia, brônquios e pulmão",12.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Bexiga,1.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Cavidade oral,2.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Colo do útero,11.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Corpo do útero,6.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Cólon e reto,17.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Estômago,4.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Esôfago,1.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Fígado,1.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Glândula tireoide,9.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Laringe,0.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Leucemias,2.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Linfoma de Hodgkin,0.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Linfoma não Hodgkin,3.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Mama feminina,43.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Ovário,4.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Pele melanoma,2.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Pâncreas,3.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,Sistema nervoso central,4.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,GO,Centro-Oeste,Mulheres,"Traqueia, brônquios e pulmão",11.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/goias
+2026,MA,Nordeste,Homens,Bexiga,2.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Cavidade oral,4.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Cólon e reto,7.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Estômago,8.84,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Esôfago,2.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Fígado,4.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Glândula tireoide,1.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Laringe,2.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Leucemias,4.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Linfoma de Hodgkin,1.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Linfoma não Hodgkin,3.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Pele melanoma,1.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Próstata,41.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Pâncreas,2.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,Sistema nervoso central,3.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Homens,"Traqueia, brônquios e pulmão",9.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Bexiga,0.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Cavidade oral,1.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Colo do útero,21.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Corpo do útero,3.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Cólon e reto,5.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Estômago,4.27,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Esôfago,0.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Fígado,3.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Glândula tireoide,8.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Laringe,0.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Leucemias,3.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Linfoma de Hodgkin,0.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Linfoma não Hodgkin,3.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Mama feminina,28.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Ovário,4.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Pele melanoma,1.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Pâncreas,2.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,Sistema nervoso central,2.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MA,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",7.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/maranhao
+2026,MG,Sudeste,Homens,Bexiga,6.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Cavidade oral,15.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Cólon e reto,20.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Estômago,10.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Esôfago,9.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Fígado,4.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Glândula tireoide,2.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Laringe,6.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Leucemias,4.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Linfoma de Hodgkin,1.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Linfoma não Hodgkin,4.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Pele melanoma,2.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Próstata,60.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Pâncreas,4.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,Sistema nervoso central,5.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Homens,"Traqueia, brônquios e pulmão",12.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Bexiga,2.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Cavidade oral,5.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Colo do útero,6.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Corpo do útero,5.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Cólon e reto,18.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Estômago,4.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Esôfago,2.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Fígado,2.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Glândula tireoide,6.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Laringe,0.84,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Leucemias,3.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Linfoma de Hodgkin,0.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Linfoma não Hodgkin,3.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Mama feminina,50.09,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Ovário,5.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Pele melanoma,1.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Pâncreas,3.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,Sistema nervoso central,3.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MG,Sudeste,Mulheres,"Traqueia, brônquios e pulmão",9.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/minas-gerais
+2026,MS,Centro-Oeste,Homens,Bexiga,4.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Cavidade oral,9.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Cólon e reto,24.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Estômago,10.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Esôfago,8.75,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Fígado,4.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Glândula tireoide,2.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Laringe,6.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Leucemias,4.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Linfoma de Hodgkin,1.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Linfoma não Hodgkin,4.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Pele melanoma,2.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Próstata,59.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Pâncreas,4.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,Sistema nervoso central,5.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Homens,"Traqueia, brônquios e pulmão",13.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Bexiga,2.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Cavidade oral,2.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Colo do útero,17.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Corpo do útero,7.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Cólon e reto,16.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Estômago,4.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Esôfago,2.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Fígado,3.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Glândula tireoide,8.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Laringe,0.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Leucemias,4.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Linfoma de Hodgkin,0.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Linfoma não Hodgkin,3.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Mama feminina,44.65,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Ovário,3.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Pele melanoma,1.99,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Pâncreas,3.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,Sistema nervoso central,3.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MS,Centro-Oeste,Mulheres,"Traqueia, brônquios e pulmão",10.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso-do-sul
+2026,MT,Centro-Oeste,Homens,Bexiga,3.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Cavidade oral,6.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Cólon e reto,12.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Estômago,7.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Esôfago,5.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Fígado,4.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Glândula tireoide,1.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Laringe,3.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Leucemias,3.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Linfoma de Hodgkin,0.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Linfoma não Hodgkin,2.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Pele melanoma,2.11,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Próstata,45.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Pâncreas,4.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,Sistema nervoso central,4.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Homens,"Traqueia, brônquios e pulmão",12.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Bexiga,1.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Cavidade oral,2.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Colo do útero,11.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Corpo do útero,2.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Cólon e reto,10.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Estômago,3.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Esôfago,1.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Fígado,2.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Glândula tireoide,7.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Laringe,0.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Leucemias,2.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Linfoma de Hodgkin,0.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Linfoma não Hodgkin,2.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Mama feminina,47.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Ovário,2.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Pele melanoma,1.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Pâncreas,3.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,Sistema nervoso central,3.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,MT,Centro-Oeste,Mulheres,"Traqueia, brônquios e pulmão",8.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/mato-grosso
+2026,PA,Norte,Homens,Bexiga,3.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Cavidade oral,4.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Cólon e reto,8.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Estômago,16.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Esôfago,3.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Fígado,5.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Glândula tireoide,0.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Laringe,3.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Leucemias,4.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Linfoma de Hodgkin,0.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Linfoma não Hodgkin,2.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Pele melanoma,0.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Próstata,30.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Pâncreas,2.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,Sistema nervoso central,3.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Homens,"Traqueia, brônquios e pulmão",10.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Bexiga,0.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Cavidade oral,2.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Colo do útero,19.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Corpo do útero,2.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Cólon e reto,7.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Estômago,7.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Esôfago,0.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Fígado,3.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Glândula tireoide,3.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Laringe,0.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Leucemias,3.11,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Linfoma de Hodgkin,0.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Linfoma não Hodgkin,1.98,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Mama feminina,28.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Ovário,3.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Pele melanoma,0.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Pâncreas,2.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,Sistema nervoso central,3.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PA,Norte,Mulheres,"Traqueia, brônquios e pulmão",7.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/para
+2026,PB,Nordeste,Homens,Bexiga,3.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Cavidade oral,7.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Cólon e reto,12.58,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Estômago,10.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Esôfago,5.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Fígado,5.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Glândula tireoide,5.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Laringe,5.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Leucemias,5.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Linfoma de Hodgkin,1.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Linfoma não Hodgkin,5.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Pele melanoma,2.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Próstata,59.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Pâncreas,3.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,Sistema nervoso central,4.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Homens,"Traqueia, brônquios e pulmão",11.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Bexiga,1.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Cavidade oral,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Colo do útero,14.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Corpo do útero,6.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Cólon e reto,8.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Estômago,5.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Esôfago,1.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Fígado,3.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Glândula tireoide,8.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Laringe,0.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Leucemias,4.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Linfoma de Hodgkin,1.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Linfoma não Hodgkin,4.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Mama feminina,53.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Ovário,5.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Pele melanoma,1.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Pâncreas,3.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,Sistema nervoso central,4.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PB,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",8.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/paraiba
+2026,PE,Nordeste,Homens,Bexiga,3.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Cavidade oral,10.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Cólon e reto,12.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Estômago,10.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Esôfago,6.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Fígado,5.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Glândula tireoide,2.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Laringe,5.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Leucemias,5.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Linfoma de Hodgkin,1.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Linfoma não Hodgkin,3.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Pele melanoma,1.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Próstata,44.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Pâncreas,4.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,Sistema nervoso central,5.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Homens,"Traqueia, brônquios e pulmão",11.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Bexiga,1.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Cavidade oral,2.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Colo do útero,11.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Corpo do útero,6.89,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Cólon e reto,11.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Estômago,5.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Esôfago,1.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Fígado,3.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Glândula tireoide,7.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Laringe,0.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Leucemias,3.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Linfoma de Hodgkin,0.84,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Linfoma não Hodgkin,2.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Mama feminina,50.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Ovário,6.19,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Pele melanoma,1.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Pâncreas,4.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,Sistema nervoso central,4.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PE,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",8.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/pernambuco
+2026,PI,Nordeste,Homens,Bexiga,2.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Cavidade oral,6.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Cólon e reto,10.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Estômago,6.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Esôfago,4.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Fígado,4.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Glândula tireoide,2.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Laringe,4.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Leucemias,4.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Linfoma de Hodgkin,1.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Linfoma não Hodgkin,4.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Pele melanoma,2.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Próstata,45.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Pâncreas,3.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,Sistema nervoso central,4.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Homens,"Traqueia, brônquios e pulmão",12.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Bexiga,1.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Cavidade oral,2.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Colo do útero,15.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Corpo do útero,3.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Cólon e reto,8.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Estômago,3.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Esôfago,1.31,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Fígado,3.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Glândula tireoide,11.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Laringe,0.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Leucemias,3.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Linfoma de Hodgkin,0.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Linfoma não Hodgkin,2.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Mama feminina,37.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Ovário,5.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Pele melanoma,1.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Pâncreas,2.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,Sistema nervoso central,3.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PI,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",6.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/piaui
+2026,PR,Sul,Homens,Bexiga,6.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Cavidade oral,10.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Cólon e reto,23.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Estômago,12.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Esôfago,8.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Fígado,5.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Glândula tireoide,1.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Laringe,5.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Leucemias,5.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Linfoma de Hodgkin,1.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Linfoma não Hodgkin,5.25,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Pele melanoma,5.65,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Próstata,39.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Pâncreas,6.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,Sistema nervoso central,6.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Homens,"Traqueia, brônquios e pulmão",16.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Bexiga,2.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Cavidade oral,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Colo do útero,13.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Corpo do útero,4.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Cólon e reto,17.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Estômago,5.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Esôfago,1.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Fígado,2.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Glândula tireoide,4.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Laringe,0.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Leucemias,4.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Linfoma de Hodgkin,1.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Linfoma não Hodgkin,4.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Mama feminina,47.65,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Ovário,4.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Pele melanoma,3.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Pâncreas,4.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,Sistema nervoso central,4.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,PR,Sul,Mulheres,"Traqueia, brônquios e pulmão",11.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/parana
+2026,RJ,Sudeste,Homens,Bexiga,7.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Cavidade oral,8.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Cólon e reto,26.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Estômago,8.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Esôfago,4.67,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Fígado,4.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Glândula tireoide,2.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Laringe,4.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Leucemias,4.54,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Linfoma de Hodgkin,1.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Linfoma não Hodgkin,5.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Pele melanoma,2.75,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Próstata,72.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Pâncreas,5.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,Sistema nervoso central,5.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Homens,"Traqueia, brônquios e pulmão",13.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Bexiga,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Cavidade oral,3.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Colo do útero,13.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Corpo do útero,9.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Cólon e reto,20.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Estômago,4.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Esôfago,0.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Fígado,2.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Glândula tireoide,6.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Laringe,0.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Leucemias,3.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Linfoma de Hodgkin,0.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Linfoma não Hodgkin,3.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Mama feminina,53.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Ovário,5.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Pele melanoma,1.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Pâncreas,4.27,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,Sistema nervoso central,3.98,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RJ,Sudeste,Mulheres,"Traqueia, brônquios e pulmão",10.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-de-janeiro
+2026,RN,Nordeste,Homens,Bexiga,3.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Cavidade oral,8.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Cólon e reto,13.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Estômago,11.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Esôfago,6.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Fígado,4.09,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Glândula tireoide,2.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Laringe,6.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Leucemias,6.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Linfoma de Hodgkin,2.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Linfoma não Hodgkin,4.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Pele melanoma,3.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Próstata,49.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Pâncreas,3.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,Sistema nervoso central,5.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Homens,"Traqueia, brônquios e pulmão",14.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Bexiga,1.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Cavidade oral,2.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Colo do útero,13.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Corpo do útero,6.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Cólon e reto,10.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Estômago,6.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Esôfago,1.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Fígado,2.48,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Glândula tireoide,10.01,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Laringe,0.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Leucemias,3.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Linfoma de Hodgkin,1.27,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Linfoma não Hodgkin,4.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Mama feminina,51.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Ovário,5.83,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Pele melanoma,2.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Pâncreas,3.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,Sistema nervoso central,2.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RN,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",9.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-norte
+2026,RO,Norte,Homens,Bexiga,3.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Cavidade oral,5.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Cólon e reto,11.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Estômago,11.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Esôfago,5.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Fígado,6.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Glândula tireoide,1.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Laringe,4.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Leucemias,3.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Linfoma de Hodgkin,0.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Linfoma não Hodgkin,2.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Pele melanoma,2.52,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Próstata,31.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Pâncreas,3.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,Sistema nervoso central,3.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Homens,"Traqueia, brônquios e pulmão",11.85,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Bexiga,2.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Cavidade oral,4.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Colo do útero,16.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Corpo do útero,2.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Cólon e reto,11.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Estômago,5.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Esôfago,1.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Fígado,5.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Glândula tireoide,3.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Laringe,0.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Leucemias,4.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Linfoma de Hodgkin,0.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Linfoma não Hodgkin,1.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Mama feminina,40.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Ovário,3.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Pele melanoma,1.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Pâncreas,3.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,Sistema nervoso central,3.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RO,Norte,Mulheres,"Traqueia, brônquios e pulmão",9.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rondonia
+2026,RR,Norte,Homens,Bexiga,1.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Cavidade oral,5.74,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Cólon e reto,7.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Estômago,8.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Esôfago,3.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Fígado,6.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Glândula tireoide,0.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Laringe,2.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Leucemias,3.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Linfoma de Hodgkin,0.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Linfoma não Hodgkin,3.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Pele melanoma,1.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Próstata,34.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Pâncreas,2.92,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,Sistema nervoso central,3.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Homens,"Traqueia, brônquios e pulmão",10.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Bexiga,0.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Cavidade oral,0.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Colo do útero,19.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Corpo do útero,2.44,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Cólon e reto,9.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Estômago,5.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Esôfago,0.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Fígado,4.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Glândula tireoide,4.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Laringe,0.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Leucemias,4.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Linfoma de Hodgkin,0.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Linfoma não Hodgkin,1.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Mama feminina,31.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Ovário,3.40,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Pele melanoma,1.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Pâncreas,2.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,Sistema nervoso central,4.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RR,Norte,Mulheres,"Traqueia, brônquios e pulmão",7.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/roraima
+2026,RS,Sul,Homens,Bexiga,6.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Cavidade oral,5.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Cólon e reto,22.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Estômago,8.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Esôfago,10.09,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Fígado,7.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Glândula tireoide,1.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Laringe,4.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Leucemias,4.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Linfoma de Hodgkin,0.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Linfoma não Hodgkin,6.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Pele melanoma,4.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Próstata,35.78,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Pâncreas,6.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,Sistema nervoso central,5.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Homens,"Traqueia, brônquios e pulmão",23.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Bexiga,2.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Cavidade oral,1.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Colo do útero,8.14,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Corpo do útero,3.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Cólon e reto,15.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Estômago,4.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Esôfago,2.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Fígado,3.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Glândula tireoide,2.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Laringe,0.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Leucemias,3.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Linfoma de Hodgkin,0.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Linfoma não Hodgkin,2.99,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Mama feminina,38.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Ovário,3.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Pele melanoma,3.26,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Pâncreas,4.94,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,Sistema nervoso central,3.84,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,RS,Sul,Mulheres,"Traqueia, brônquios e pulmão",14.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/rio-grande-do-sul
+2026,SC,Sul,Homens,Bexiga,13.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Cavidade oral,14.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Cólon e reto,22.34,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Estômago,15.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Esôfago,7.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Fígado,8.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Glândula tireoide,1.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Laringe,7.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Leucemias,8.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Linfoma de Hodgkin,2.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Linfoma não Hodgkin,9.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Pele melanoma,10.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Próstata,35.91,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Pâncreas,7.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,Sistema nervoso central,9.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Homens,"Traqueia, brônquios e pulmão",25.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Bexiga,2.71,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Cavidade oral,4.64,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Colo do útero,17.93,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Corpo do útero,5.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Cólon e reto,23.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Estômago,7.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Esôfago,2.55,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Fígado,3.98,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Glândula tireoide,4.90,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Laringe,0.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Leucemias,10.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Linfoma de Hodgkin,1.42,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Linfoma não Hodgkin,8.36,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Mama feminina,73.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Ovário,5.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Pele melanoma,8.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Pâncreas,6.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,Sistema nervoso central,5.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SC,Sul,Mulheres,"Traqueia, brônquios e pulmão",16.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/santa-catarina
+2026,SE,Nordeste,Homens,Bexiga,4.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Cavidade oral,9.30,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Cólon e reto,13.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Estômago,10.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Esôfago,4.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Fígado,5.04,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Glândula tireoide,6.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Laringe,6.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Leucemias,4.12,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Linfoma de Hodgkin,1.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Linfoma não Hodgkin,4.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Pele melanoma,3.02,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Próstata,55.16,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Pâncreas,4.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,Sistema nervoso central,3.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Homens,"Traqueia, brônquios e pulmão",10.68,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Bexiga,1.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Cavidade oral,3.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Colo do útero,15.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Corpo do útero,6.37,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Cólon e reto,14.24,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Estômago,3.84,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Esôfago,1.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Fígado,2.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Glândula tireoide,10.22,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Laringe,0.59,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Leucemias,3.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Linfoma de Hodgkin,0.70,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Linfoma não Hodgkin,3.21,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Mama feminina,35.38,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Ovário,5.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Pele melanoma,1.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Pâncreas,3.50,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,Sistema nervoso central,2.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SE,Nordeste,Mulheres,"Traqueia, brônquios e pulmão",7.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sergipe
+2026,SP,Sudeste,Homens,Bexiga,9.20,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Cavidade oral,10.15,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Cólon e reto,26.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Estômago,10.72,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Esôfago,5.63,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Fígado,6.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Glândula tireoide,2.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Laringe,6.61,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Leucemias,5.45,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Linfoma de Hodgkin,1.82,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Linfoma não Hodgkin,5.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Pele melanoma,5.00,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Próstata,61.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Pâncreas,5.97,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,Sistema nervoso central,5.25,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Homens,"Traqueia, brônquios e pulmão",15.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Bexiga,3.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Cavidade oral,3.66,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Colo do útero,9.49,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Corpo do útero,7.35,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Cólon e reto,19.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Estômago,5.29,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Esôfago,0.80,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Fígado,2.73,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Glândula tireoide,10.06,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Laringe,0.77,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Leucemias,3.41,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Linfoma de Hodgkin,1.05,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Linfoma não Hodgkin,4.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Mama feminina,57.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Ovário,5.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Pele melanoma,3.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Pâncreas,4.95,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,Sistema nervoso central,3.57,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,SP,Sudeste,Mulheres,"Traqueia, brônquios e pulmão",11.69,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/sao-paulo
+2026,TO,Norte,Homens,Bexiga,2.79,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Cavidade oral,3.60,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Colo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Corpo do útero,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Cólon e reto,12.13,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Estômago,8.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Esôfago,4.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Fígado,3.07,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Glândula tireoide,0.56,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Laringe,3.09,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Leucemias,3.08,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Linfoma de Hodgkin,0.39,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Linfoma não Hodgkin,2.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Mama feminina,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Ovário,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Pele melanoma,0.96,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Próstata,41.23,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Pâncreas,3.46,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,Sistema nervoso central,3.62,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Homens,"Traqueia, brônquios e pulmão",8.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Bexiga,1.87,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Cavidade oral,2.51,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Colo do útero,14.76,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Corpo do útero,3.47,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Cólon e reto,9.17,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Estômago,3.81,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Esôfago,2.43,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Fígado,4.52,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Glândula tireoide,2.99,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Laringe,1.03,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Leucemias,2.33,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Linfoma de Hodgkin,0.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Linfoma não Hodgkin,1.18,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Mama feminina,36.53,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Ovário,5.86,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Pele melanoma,1.10,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Próstata,,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Pâncreas,2.28,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,Sistema nervoso central,3.32,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
+2026,TO,Norte,Mulheres,"Traqueia, brônquios e pulmão",8.88,https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/tocantins
